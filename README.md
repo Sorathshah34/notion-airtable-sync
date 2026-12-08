@@ -1,4 +1,6 @@
 # Notion → Airtable Sync (Python)
+A Python ETL script that reads tasks from the Notion REST API using pagination, transforms them, and upserts them into Airtable, which makes it idempotent. It respects rate limits with exponential backoff, supports a dry-run mode, is covered by unit tests, and keeps secrets in environment variables.
+
 
 A Python ETL script that syncs tasks from a Notion database into an Airtable table.
 It is safe to run repeatedly: existing rows are **updated**, never duplicated.
